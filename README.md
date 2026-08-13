@@ -1,43 +1,38 @@
-# ventura.apis
+# 📄 README Template Padrão
 
-![Status](https://img.shields.io/badge/status-curation%20%2B%20skill-blueviolet)
-![License](https://img.shields.io/github/license/venturalabs-ai/ventura.apis)
-![Stars](https://img.shields.io/github/stars/venturalabs-ai/ventura.apis)
+## Preencher conforme o repositório
 
-**Curadoria prática de APIs públicas e método determinístico para selecionar, documentar e reutilizar integrações.**
+# Nome do Repositório
 
-## Classificação
+> **Descrição curta do que este repositório faz**
 
-**Curation / Skill Repository.** Não é catálogo oficial de nenhum provedor e não garante disponibilidade, gratuidade ou estabilidade de APIs externas.
+## 🛠 Tecnologias
 
-## Referência upstream
+- Linguagem: [Python/TypeScript/Etc.]
+- Framework: [Nome do framework]
+- Ferramentas: [Ferramentas usadas]
 
-Inspirado por iniciativas comunitárias como `public-apis`, mantendo curadoria e estrutura próprias.
+## 🚀 Quick Start
 
-## Escopo
+```bash
+# Instruções de setup
+git clone https://github.com/venturalabs-ai/[repo-name].git
+cd [repo-name]
+# Comandos de instalação
+```
 
-- clima e geodados;
-- finanças;
-- entretenimento;
-- IA/ML;
-- desenvolvimento;
-- dados abertos;
-- serviços de utilidade.
+## 📦 Licença
 
-## Método Ventura
+[MIT License](LICENSE)
 
-`EXPLORE → COMPILE → REPLAY → REGENERATE`
+## 🤝 Como Contribuir
 
-Cada integração deve registrar endpoint, autenticação, limites, contrato de resposta e fallback antes de ser reutilizada.
+1. Fork o repositório
+2. Crie uma branch (`git checkout -b feature/nova-funcionalidade`)
+3. Commit suas mudanças (`git commit -m 'feat: adicionar nova funcionalidade'`)
+4. Push para a branch (`git push origin feature/nova-funcionalidade`)
+5. Abra um Pull Request
 
-## Critérios de curadoria
+## 📞 Contato
 
-- documentação acessível;
-- utilidade prática;
-- condições de uso claras;
-- manutenção/estabilidade verificáveis;
-- preferência por APIs oficiais.
-
-## Licença
-
-Consulte [LICENSE](LICENSE). APIs listadas mantêm seus próprios termos e licenças.
+- GitHub: [@venturalabs-ai](https://github.com/venturalabs-ai)
